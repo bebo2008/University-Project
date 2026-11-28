@@ -900,5 +900,155 @@
       },
       "id": "50"
     }
+  ],
+  "professors": [
+    {
+      "avatar": "https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/male/512/12.jpg",
+      "name": "Dr. Ahmed Hassan",
+      "email": "ahmed.hassan@m1.edu",
+      "password": "prof1001",
+      "phone": "010-2037-5091",
+      "college": "Engineering",
+      "courses": [
+        "Mechanics",
+        "Thermodynamics"
+      ],
+      "office": "Building B, Room 204",
+      "officeHours": "Sun & Tue 10:00 - 12:00",
+      "id": "1"
+    },
+    {
+      "avatar": "https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/8.jpg",
+      "name": "Dr. Sara Mansour",
+      "email": "sara.mansour@m1.edu",
+      "password": "prof1002",
+      "phone": "010-2074-5182",
+      "college": "Engineering",
+      "courses": [
+        "Circuit Analysis"
+      ],
+      "office": "Building B, Room 210",
+      "officeHours": "Mon & Wed 11:00 - 13:00",
+      "id": "2"
+    },
+    {
+      "avatar": "https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/male/512/33.jpg",
+      "name": "Dr. Omar Khaled",
+      "email": "omar.khaled@m1.edu",
+      "password": "prof1003",
+      "phone": "010-2111-5273",
+      "college": "Science",
+      "courses": [
+        "Physics",
+        "Chemistry"
+      ],
+      "office": "Building C, Room 105",
+      "officeHours": "Sun & Thu 09:00 - 11:00",
+      "id": "3"
+    },
+    {
+      "avatar": "https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/19.jpg",
+      "name": "Dr. Laila Farouk",
+      "email": "laila.farouk@m1.edu",
+      "password": "prof1004",
+      "phone": "010-2148-5364",
+      "college": "Science",
+      "courses": [
+        "Biology"
+      ],
+      "office": "Building C, Room 112",
+      "officeHours": "Tue & Thu 12:00 - 14:00",
+      "id": "4"
+    },
+    {
+      "avatar": "https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/male/512/47.jpg",
+      "name": "Dr. Youssef Nabil",
+      "email": "youssef.nabil@m1.edu",
+      "password": "prof1005",
+      "phone": "010-2185-5455",
+      "college": "Computer Science",
+      "courses": [
+        "Data Structures",
+        "Algorithms"
+      ],
+      "office": "Building D, Room 301",
+      "officeHours": "Mon & Wed 10:00 - 12:00",
+      "id": "5"
+    },
+    {
+      "avatar": "https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/26.jpg",
+      "name": "Dr. Mona Adel",
+      "email": "mona.adel@m1.edu",
+      "password": "prof1006",
+      "phone": "010-2222-5546",
+      "college": "Computer Science",
+      "courses": [
+        "Databases"
+      ],
+      "office": "Building D, Room 305",
+      "officeHours": "Sun & Tue 13:00 - 15:00",
+      "id": "6"
+    },
+    {
+      "avatar": "https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/male/512/5.jpg",
+      "name": "Dr. Karim Salem",
+      "email": "karim.salem@m1.edu",
+      "password": "prof1007",
+      "phone": "010-2259-5637",
+      "college": "Business",
+      "courses": [
+        "Accounting",
+        "Marketing",
+        "Economics"
+      ],
+      "office": "Building A, Room 120",
+      "officeHours": "Mon & Thu 10:00 - 12:00",
+      "id": "7"
+    },
+    {
+      "avatar": "https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/31.jpg",
+      "name": "Dr. Nadia Ibrahim",
+      "email": "nadia.ibrahim@m1.edu",
+      "password": "prof1008",
+      "phone": "010-2296-5728",
+      "college": "Arts",
+      "courses": [
+        "Art History",
+        "Literature",
+        "Design"
+      ],
+      "office": "Building E, Room 220",
+      "officeHours": "Tue & Wed 09:00 - 11:00",
+      "id": "8"
+    },
+    {
+      "avatar": "https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/male/512/60.jpg",
+      "name": "Dr. Tarek Mostafa",
+      "email": "tarek.mostafa@m1.edu",
+      "password": "prof1009",
+      "phone": "010-2333-5819",
+      "college": "Medicine",
+      "courses": [
+        "Anatomy",
+        "Physiology"
+      ],
+      "office": "Medical Building, Room 401",
+      "officeHours": "Sun & Wed 12:00 - 14:00",
+      "id": "9"
+    },
+    {
+      "avatar": "https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/44.jpg",
+      "name": "Dr. Hana Samir",
+      "email": "hana.samir@m1.edu",
+      "password": "prof1010",
+      "phone": "010-2370-5910",
+      "college": "Medicine",
+      "courses": [
+        "Biochemistry"
+      ],
+      "office": "Medical Building, Room 410",
+      "officeHours": "Mon & Thu 13:00 - 15:00",
+      "id": "10"
+    }
   ]
 }
