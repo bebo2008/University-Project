@@ -21,7 +21,7 @@
         return;
       }
       sessionStorage.setItem("studentId", user.id);   
-      location.href = "dashboard.html";              
+      location.href = "studentDashboard.html";              
     } catch (error) {
   console.log(error);
   errorBox.textContent = "Can't reach the server";
