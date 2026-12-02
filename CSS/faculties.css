@@ -1,0 +1,112 @@
+
+
+.faculties_head{
+    padding: 80px 40px;
+}
+
+
+
+
+/*!  تدريج الالوان في الخلفية */
+#faculties {
+    padding: 80px 40px;
+    background: radial-gradient(
+        ellipse at center,
+        #142b48 0%,
+        #0b1b30 55%,
+        #071426 100%
+    );
+}
+
+
+.faculties-container {
+    gap: 30px;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(280px, 1fr));
+    gap: 30px;
+
+}
+
+.faculty-card {
+    border-radius: 20px;
+    border: 2px solid rgba(80, 32, 253, 0.35);
+    display: grid;
+    grid-template-columns: minmax(0, 58fr) minmax(0, 42fr);
+    width: 100%;
+    height: 220px;
+    max-width: 350px;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+.faculty-card h3 {
+    
+    color: #2092fd;
+    font-size: 22px;
+    margin-bottom: 50px;
+    border-radius: 30px;
+    padding-left: 20px;
+
+}
+
+/* effect */
+.faculty-card:hover {
+    background-color: #183653;
+    transform: scale(1.1);
+    border-radius: 30px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.4);
+    transition: transform 0.5s ease-in-out,
+            box-shadow 0.5s ease-in-out,
+            background-color 0.5s ease-in-out,
+            border-radius 0.5s ease-in-out;
+    
+}
+
+
+.faculty-info {
+    display: flex;
+    flex-direction: column;
+    flex: 0 0 42%;
+    min-width: 0;
+}
+
+
+.faculty-card img {
+    width: 100%;
+    height: 100%;          /* الصورة تملا طول الكارت */
+    object-fit: cover;
+    object-position: center;
+    border-radius: 20px 0 0 20px;
+}
+
+.faculties-label{
+    color: #4da8ff;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+}
+.faculties_head h2 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.faculty-info a {
+     margin-top: auto;      
+    align-self: flex-end;
+    text-decoration: none;
+    padding: 10px 18px;
+    border-radius: 20px;
+    background-color: #183653;
+    color: #e2e8f0;
+    transition: background-color 0.3s ease;
+}
+.faculty-info a:hover {
+    background-color: #24496b;
+}
+
+
+#computer link{
+    align-self: 30px;
+}
