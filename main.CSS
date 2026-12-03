@@ -1,0 +1,27 @@
+        body{
+        margin: 0;
+        padding: 0px 0px;
+        background-color: #071426;
+
+
+            background: radial-gradient(
+            ellipse at center,
+            #142b48 0%,
+            #0b1b30 55%,
+            #071426 100%
+        );
+
+        min-height: 100vh;
+        font-family: Arial, sans-serif;
+        color: white;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+
+
+
+
+
