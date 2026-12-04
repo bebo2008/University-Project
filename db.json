@@ -1,0 +1,1054 @@
+{
+  "students": [
+    {
+      "avatar": "https://avatars.githubusercontent.com/u/3423093",
+      "name": "Chelsea Luettgen",
+      "email": "Madison59@hotmail.com",
+      "password": "KpNrFxFvyxYuhmL",
+      "country": "Burkina Faso",
+      "city": "East Tyrastad",
+      "gender": "Male to female",
+      "phone": "(628) 475-8871 x412",
+      "college": "Engineering",
+      "gpa": 3.25,
+      "grades": {
+        "Mechanics": 83,
+        "Thermodynamics": 66,
+        "Circuit Analysis": 95
+      },
+      "id": "1"
+    },
+    {
+      "avatar": "https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/50.jpg",
+      "name": "Elbert Torphy",
+      "email": "Devante_Mann63@hotmail.com",
+      "password": "8ftnNBWsowwtqkt",
+      "country": "Kenya",
+      "city": "East Brando",
+      "gender": "Female to male",
+      "phone": "(262) 771-2375 x7423",
+      "college": "Medicine",
+      "gpa": 2.97,
+      "grades": {
+        "Anatomy": 64,
+        "Physiology": 96,
+        "Biochemistry": 63
+      },
+      "id": "2"
+    },
+    {
+      "avatar": "https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/21.jpg",
+      "name": "Merle Predovic",
+      "email": "Violet_Hauck41@yahoo.com",
+      "password": "WbJ9K0KHyNUrTyk",
+      "country": "Djibouti",
+      "city": "West Rasheed",
+      "gender": "Trans woman",
+      "phone": "504.416.2828",
+      "college": "Computer Science",
+      "gpa": 3.44,
+      "grades": {
+        "Data Structures": 73,
+        "Algorithms": 91,
+        "Databases": 94
+      },
+      "id": "3"
+    },
+    {
+      "avatar": "https://avatars.githubusercontent.com/u/65402680",
+      "name": "Dana Brakus",
+      "email": "Billie_Miller9@gmail.com",
+      "password": "dNwBgNPBNBsc36l",
+      "country": "Greece",
+      "city": "Saginaw",
+      "gender": "Trans woman",
+      "phone": "(402) 561-5868 x293",
+      "college": "Science",
+      "gpa": 3.41,
+      "grades": {
+        "Physics": 87,
+        "Chemistry": 80,
+        "Biology": 89
+      },
+      "id": "4"
+    },
+    {
+      "avatar": "https://avatars.githubusercontent.com/u/35183059",
+      "name": "Dr. Samuel Will-Prosacco",
+      "email": "Emmie_Russel@yahoo.com",
+      "password": "v_CFY3MUhtSddTa",
+      "country": "Cote d'Ivoire",
+      "city": "Conroyboro",
+      "gender": "Transmasculine",
+      "phone": "916-251-3277 x288",
+      "college": "Arts",
+      "gpa": 3.59,
+      "grades": {
+        "Art History": 97,
+        "Literature": 89,
+        "Design": 83
+      },
+      "id": "5"
+    },
+    {
+      "avatar": "https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/92.jpg",
+      "name": "Shawn Sauer",
+      "email": "Tony.Adams86@hotmail.com",
+      "password": "jUlzTBuLQsl2g44",
+      "country": "Palau",
+      "city": "Lake Jeromefield",
+      "gender": "Female to male transgender man",
+      "phone": "650.814.6480",
+      "college": "Engineering",
+      "gpa": 3.0,
+      "grades": {
+        "Mechanics": 79,
+        "Thermodynamics": 75,
+        "Circuit Analysis": 71
+      },
+      "id": "6"
+    },
+    {
+      "avatar": "https://avatars.githubusercontent.com/u/58358790",
+      "name": "Corey Doyle",
+      "email": "Americo.King@yahoo.com",
+      "password": "NFaNeU_Wo7dlVXS",
+      "country": "Singapore",
+      "city": "Ritchiestad",
+      "gender": "Trans",
+      "phone": "1-307-604-3162 x99775",
+      "college": "Medicine",
+      "gpa": 3.15,
+      "grades": {
+        "Anatomy": 75,
+        "Physiology": 65,
+        "Biochemistry": 96
+      },
+      "id": "7"
+    },
+    {
+      "avatar": "https://avatars.githubusercontent.com/u/54190390",
+      "name": "Amanda Stoltenberg V",
+      "email": "Frederick14@yahoo.com",
+      "password": "nJ0SVY5eLVOU6ok",
+      "country": "Sierra Leone",
+      "city": "Hodkiewiczcester",
+      "gender": "Transsexual man",
+      "phone": "(368) 635-2590 x4387",
+      "college": "Arts",
+      "gpa": 3.51,
+      "grades": {
+        "Art History": 79,
+        "Literature": 93,
+        "Design": 91
+      },
+      "id": "8"
+    },
+    {
+      "avatar": "https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/male/512/40.jpg",
+      "name": "Theodore Walker",
+      "email": "Mohamed79@hotmail.com",
+      "password": "N_7d2wH1fwKPL7K",
+      "country": "American Samoa",
+      "city": "North Marian",
+      "gender": "Woman",
+      "phone": "(261) 919-9863 x1424",
+      "college": "Arts",
+      "gpa": 3.29,
+      "grades": {
+        "Art History": 81,
+        "Literature": 88,
+        "Design": 78
+      },
+      "id": "9"
+    },
+    {
+      "avatar": "https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/male/512/28.jpg",
+      "name": "Cody Torphy",
+      "email": "Zetta35@hotmail.com",
+      "password": "1EI6U0t4WLWonDX",
+      "country": "Austria",
+      "city": "South Wilfrid",
+      "gender": "Bigender",
+      "phone": "(486) 365-7841 x38286",
+      "college": "Medicine",
+      "gpa": 3.05,
+      "grades": {
+        "Anatomy": 98,
+        "Physiology": 64,
+        "Biochemistry": 67
+      },
+      "id": "10"
+    },
+    {
+      "avatar": "https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/15.jpg",
+      "name": "Ray Gottlieb",
+      "email": "Rosemary.McClure67@gmail.com",
+      "password": "oZHif0b2guM1D6a",
+      "country": "French Southern Territories",
+      "city": "Town 'n' Country",
+      "gender": "Male to female trans woman",
+      "phone": "1-592-566-8961 x5332",
+      "college": "Engineering",
+      "gpa": 3.31,
+      "grades": {
+        "Mechanics": 92,
+        "Thermodynamics": 86,
+        "Circuit Analysis": 70
+      },
+      "id": "11"
+    },
+    {
+      "avatar": "https://avatars.githubusercontent.com/u/98157043",
+      "name": "Eva Shanahan",
+      "email": "Maudie_Fahey@gmail.com",
+      "password": "DpA4n3nes7UMVXe",
+      "country": "Isle of Man",
+      "city": "Fort Michele",
+      "gender": "Hermaphrodite",
+      "phone": "(732) 785-6662",
+      "college": "Computer Science",
+      "gpa": 3.21,
+      "grades": {
+        "Data Structures": 81,
+        "Algorithms": 69,
+        "Databases": 91
+      },
+      "id": "12"
+    },
+    {
+      "avatar": "https://avatars.githubusercontent.com/u/14600639",
+      "name": "Greg Kassulke",
+      "email": "Myah.Schaefer@yahoo.com",
+      "password": "Bo2gyFXawPk3V65",
+      "country": "Venezuela",
+      "city": "Alannaview",
+      "gender": "Genderqueer",
+      "phone": "1-427-227-7927 x715",
+      "college": "Engineering",
+      "gpa": 2.83,
+      "grades": {
+        "Mechanics": 86,
+        "Thermodynamics": 62,
+        "Circuit Analysis": 64
+      },
+      "id": "13"
+    },
+    {
+      "avatar": "https://avatars.githubusercontent.com/u/51350328",
+      "name": "Terence Bosco",
+      "email": "Francisca.Sanford56@gmail.com",
+      "password": "ZqNwFXpkQZya2CX",
+      "country": "North Macedonia",
+      "city": "Lake Carey",
+      "gender": "Trigender",
+      "phone": "674.870.2588 x17883",
+      "college": "Computer Science",
+      "gpa": 3.61,
+      "grades": {
+        "Data Structures": 95,
+        "Algorithms": 96,
+        "Databases": 80
+      },
+      "id": "14"
+    },
+    {
+      "avatar": "https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/male/512/41.jpg",
+      "name": "Cassandra Cummings",
+      "email": "Lora.Zboncak@hotmail.com",
+      "password": "dNSz1R0VgyCmbnc",
+      "country": "New Zealand",
+      "city": "East Thea",
+      "gender": "Cisgender woman",
+      "phone": "701-657-8851 x69035",
+      "college": "Engineering",
+      "gpa": 3.48,
+      "grades": {
+        "Mechanics": 81,
+        "Thermodynamics": 82,
+        "Circuit Analysis": 98
+      },
+      "id": "15"
+    },
+    {
+      "avatar": "https://avatars.githubusercontent.com/u/17279204",
+      "name": "Ronald Frami",
+      "email": "Eric.Wehner55@gmail.com",
+      "password": "5VxKWOK_Jy4zeRf",
+      "country": "Micronesia",
+      "city": "New Fermin",
+      "gender": "MTF",
+      "phone": "840-533-3694",
+      "college": "Arts",
+      "gpa": 3.69,
+      "grades": {
+        "Art History": 91,
+        "Literature": 97,
+        "Design": 89
+      },
+      "id": "16"
+    },
+    {
+      "avatar": "https://avatars.githubusercontent.com/u/22342753",
+      "name": "Alton Hills",
+      "email": "Kameron7@hotmail.com",
+      "password": "zY0BHVPA9PRmSoh",
+      "country": "Papua New Guinea",
+      "city": "Adelefurt",
+      "gender": "Gender fluid",
+      "phone": "789.225.0654",
+      "college": "Science",
+      "gpa": 2.75,
+      "grades": {
+        "Physics": 64,
+        "Chemistry": 65,
+        "Biology": 77
+      },
+      "id": "17"
+    },
+    {
+      "avatar": "https://avatars.githubusercontent.com/u/68526253",
+      "name": "Mr. Christian Hauck",
+      "email": "Meghan_Moore@yahoo.com",
+      "password": "Pe_6jHMqaaUUM4U",
+      "country": "France",
+      "city": "Justynview",
+      "gender": "Genderflux",
+      "phone": "679.574.2271",
+      "college": "Engineering",
+      "gpa": 2.89,
+      "grades": {
+        "Mechanics": 90,
+        "Thermodynamics": 64,
+        "Circuit Analysis": 63
+      },
+      "id": "18"
+    },
+    {
+      "avatar": "https://avatars.githubusercontent.com/u/45314237",
+      "name": "Kelly Cole",
+      "email": "Dewitt29@yahoo.com",
+      "password": "JtvjB47vsZxjpaU",
+      "country": "New Zealand",
+      "city": "Hillsboro",
+      "gender": "Hermaphrodite",
+      "phone": "824-779-9591 x979",
+      "college": "Business",
+      "gpa": 3.51,
+      "grades": {
+        "Accounting": 79,
+        "Marketing": 96,
+        "Economics": 88
+      },
+      "id": "19"
+    },
+    {
+      "avatar": "https://avatars.githubusercontent.com/u/96512837",
+      "name": "Arthur Weissnat",
+      "email": "Lela_Hermiston@gmail.com",
+      "password": "_1RhY7uksu2xgWK",
+      "country": "Azerbaijan",
+      "city": "Lake Dereck",
+      "gender": "Transsexual person",
+      "phone": "513-653-1051 x3417",
+      "college": "Science",
+      "gpa": 3.25,
+      "grades": {
+        "Physics": 78,
+        "Chemistry": 84,
+        "Biology": 82
+      },
+      "id": "20"
+    },
+    {
+      "avatar": "https://avatars.githubusercontent.com/u/88264568",
+      "name": "Wanda Metz-Hettinger",
+      "email": "Zella74@hotmail.com",
+      "password": "mP7Y7UIIRRGNrec",
+      "country": "Iraq",
+      "city": "Port Benhaven",
+      "gender": "Demi-woman",
+      "phone": "(468) 615-3144",
+      "college": "Medicine",
+      "gpa": 3.09,
+      "grades": {
+        "Anatomy": 61,
+        "Physiology": 89,
+        "Biochemistry": 82
+      },
+      "id": "21"
+    },
+    {
+      "avatar": "https://avatars.githubusercontent.com/u/39653060",
+      "name": "Johnnie Weber PhD",
+      "email": "Davon.Goldner53@gmail.com",
+      "password": "I1YleA7y3sO2ETd",
+      "country": "Nicaragua",
+      "city": "Boyletown",
+      "gender": "Neither",
+      "phone": "(760) 370-0726 x3317",
+      "college": "Arts",
+      "gpa": 3.04,
+      "grades": {
+        "Art History": 70,
+        "Literature": 67,
+        "Design": 91
+      },
+      "id": "22"
+    },
+    {
+      "avatar": "https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/28.jpg",
+      "name": "Kelvin Sauer",
+      "email": "Moriah.Huels10@yahoo.com",
+      "password": "aeF1Og1U01yIVLI",
+      "country": "Taiwan",
+      "city": "North Moisescester",
+      "gender": "Female to male transgender man",
+      "phone": "1-787-611-9719 x39127",
+      "college": "Science",
+      "gpa": 2.85,
+      "grades": {
+        "Physics": 63,
+        "Chemistry": 73,
+        "Biology": 78
+      },
+      "id": "23"
+    },
+    {
+      "avatar": "https://avatars.githubusercontent.com/u/8157553",
+      "name": "Dr. Hannah Franecki",
+      "email": "Nova60@yahoo.com",
+      "password": "Mw0xEmVKUWfvxbb",
+      "country": "Guatemala",
+      "city": "Fort Katrina",
+      "gender": "Trans male",
+      "phone": "(526) 705-5583 x8611",
+      "college": "Science",
+      "gpa": 3.04,
+      "grades": {
+        "Physics": 68,
+        "Chemistry": 75,
+        "Biology": 85
+      },
+      "id": "24"
+    },
+    {
+      "avatar": "https://avatars.githubusercontent.com/u/29713426",
+      "name": "Mr. Ray Leannon",
+      "email": "Frederic_OConner61@yahoo.com",
+      "password": "IuCTPXGpNV88goD",
+      "country": "Saudi Arabia",
+      "city": "Layton",
+      "gender": "MTF",
+      "phone": "869-649-6752 x892",
+      "college": "Business",
+      "gpa": 3.21,
+      "grades": {
+        "Accounting": 85,
+        "Marketing": 91,
+        "Economics": 65
+      },
+      "id": "25"
+    },
+    {
+      "avatar": "https://avatars.githubusercontent.com/u/5526469",
+      "name": "Miranda Powlowski",
+      "email": "Lue_Crooks@hotmail.com",
+      "password": "GXAKTZzU6Er1kVm",
+      "country": "Christmas Island",
+      "city": "South Ivory",
+      "gender": "Man",
+      "phone": "965-892-2339 x94760",
+      "college": "Engineering",
+      "gpa": 3.24,
+      "grades": {
+        "Mechanics": 70,
+        "Thermodynamics": 88,
+        "Circuit Analysis": 85
+      },
+      "id": "26"
+    },
+    {
+      "avatar": "https://avatars.githubusercontent.com/u/44509256",
+      "name": "Wendell Friesen",
+      "email": "Garrison_Oberbrunner@hotmail.com",
+      "password": "z_r0Snv4vkXu6FA",
+      "country": "Jersey",
+      "city": "New Araland",
+      "gender": "Transsexual female",
+      "phone": "942.659.4860 x71768",
+      "college": "Business",
+      "gpa": 3.2,
+      "grades": {
+        "Accounting": 95,
+        "Marketing": 77,
+        "Economics": 68
+      },
+      "id": "27"
+    },
+    {
+      "avatar": "https://avatars.githubusercontent.com/u/10953876",
+      "name": "Nicholas Powlowski",
+      "email": "Kian_Wuckert14@hotmail.com",
+      "password": "oJ6Ee7vn8UTcmdq",
+      "country": "Bermuda",
+      "city": "Port Judsonboro",
+      "gender": "Cisgender female",
+      "phone": "290.898.0656 x35966",
+      "college": "Science",
+      "gpa": 3.45,
+      "grades": {
+        "Physics": 87,
+        "Chemistry": 95,
+        "Biology": 77
+      },
+      "id": "28"
+    },
+    {
+      "avatar": "https://avatars.githubusercontent.com/u/2148950",
+      "name": "Mrs. Emily Smitham",
+      "email": "Valentine_Hills41@gmail.com",
+      "password": "XAYSzLvtg5zCEaj",
+      "country": "Switzerland",
+      "city": "Wunschfield",
+      "gender": "Trans",
+      "phone": "716.731.1965 x4640",
+      "college": "Arts",
+      "gpa": 3.36,
+      "grades": {
+        "Art History": 86,
+        "Literature": 82,
+        "Design": 84
+      },
+      "id": "29"
+    },
+    {
+      "avatar": "https://avatars.githubusercontent.com/u/99347033",
+      "name": "Marshall Runolfsdottir-Greenfelder",
+      "email": "Ottis_Koepp18@hotmail.com",
+      "password": "qbsdngbHX8ljogh",
+      "country": "Bahrain",
+      "city": "Lake Misael",
+      "gender": "Female to male",
+      "phone": "(637) 872-9540 x93152",
+      "college": "Medicine",
+      "gpa": 2.77,
+      "grades": {
+        "Anatomy": 74,
+        "Physiology": 69,
+        "Biochemistry": 65
+      },
+      "id": "30"
+    },
+    {
+      "avatar": "https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/male/512/29.jpg",
+      "name": "Lorena Mante",
+      "email": "Jaclyn48@gmail.com",
+      "password": "UsxI4v7cf7nAaKF",
+      "country": "Niger",
+      "city": "Hellerstead",
+      "gender": "Male to female",
+      "phone": "284-475-1524",
+      "college": "Engineering",
+      "gpa": 2.85,
+      "grades": {
+        "Mechanics": 71,
+        "Thermodynamics": 69,
+        "Circuit Analysis": 74
+      },
+      "id": "31"
+    },
+    {
+      "avatar": "https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/male/512/75.jpg",
+      "name": "Elaine Padberg IV",
+      "email": "Jonas_Kerluke-Gorczany74@hotmail.com",
+      "password": "DKuBKXExXXYxji9",
+      "country": "Nepal",
+      "city": "Melbourne",
+      "gender": "Trans person",
+      "phone": "(544) 353-7822 x1778",
+      "college": "Business",
+      "gpa": 3.0,
+      "grades": {
+        "Accounting": 74,
+        "Marketing": 60,
+        "Economics": 91
+      },
+      "id": "32"
+    },
+    {
+      "avatar": "https://avatars.githubusercontent.com/u/55163855",
+      "name": "Kellie Rice-Fadel",
+      "email": "Rolando65@hotmail.com",
+      "password": "GNk19KwbqYu2Aow",
+      "country": "Palau",
+      "city": "East Meredith",
+      "gender": "Two-spirit person",
+      "phone": "954.335.2261",
+      "college": "Computer Science",
+      "gpa": 3.25,
+      "grades": {
+        "Data Structures": 97,
+        "Algorithms": 71,
+        "Databases": 76
+      },
+      "id": "33"
+    },
+    {
+      "avatar": "https://avatars.githubusercontent.com/u/59917671",
+      "name": "Dr. Roman Ferry",
+      "email": "Dianna.Hansen@yahoo.com",
+      "password": "G_wAujRSy9v3i_Y",
+      "country": "Cyprus",
+      "city": "Runolfssonbury",
+      "gender": "Transsexual person",
+      "phone": "323.563.0340 x37591",
+      "college": "Computer Science",
+      "gpa": 2.76,
+      "grades": {
+        "Data Structures": 78,
+        "Algorithms": 60,
+        "Databases": 69
+      },
+      "id": "34"
+    },
+    {
+      "avatar": "https://avatars.githubusercontent.com/u/95631146",
+      "name": "Harriet Kemmer",
+      "email": "Mathias83@gmail.com",
+      "password": "Q8zW1llTTLwwwKp",
+      "country": "Portugal",
+      "city": "East Cheyanneview",
+      "gender": "Female to male",
+      "phone": "927.374.1778",
+      "college": "Business",
+      "gpa": 3.51,
+      "grades": {
+        "Accounting": 86,
+        "Marketing": 94,
+        "Economics": 83
+      },
+      "id": "35"
+    },
+    {
+      "avatar": "https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/39.jpg",
+      "name": "Jeffery Dietrich",
+      "email": "Nolan_OKon52@hotmail.com",
+      "password": "uRASNWdiQ358URX",
+      "country": "Tanzania",
+      "city": "Heaneyfurt",
+      "gender": "Transgender female",
+      "phone": "1-306-427-5297 x879",
+      "college": "Medicine",
+      "gpa": 3.25,
+      "grades": {
+        "Anatomy": 96,
+        "Physiology": 80,
+        "Biochemistry": 68
+      },
+      "id": "36"
+    },
+    {
+      "avatar": "https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/22.jpg",
+      "name": "Alberto Lindgren IV",
+      "email": "Craig.Toy76@gmail.com",
+      "password": "i99KIYPVrkF6MGq",
+      "country": "France",
+      "city": "Buffalo",
+      "gender": "Transsexual female",
+      "phone": "991.682.7269",
+      "college": "Computer Science",
+      "gpa": 3.25,
+      "grades": {
+        "Data Structures": 92,
+        "Algorithms": 63,
+        "Databases": 89
+      },
+      "id": "37"
+    },
+    {
+      "avatar": "https://avatars.githubusercontent.com/u/15908067",
+      "name": "Laurence Luettgen",
+      "email": "Callie_Herman@yahoo.com",
+      "password": "7FemJZUnhm673eF",
+      "country": "Samoa",
+      "city": "North Las Vegas",
+      "gender": "Xenogender",
+      "phone": "(613) 226-6965",
+      "college": "Science",
+      "gpa": 3.53,
+      "grades": {
+        "Physics": 95,
+        "Chemistry": 85,
+        "Biology": 85
+      },
+      "id": "38"
+    },
+    {
+      "avatar": "https://avatars.githubusercontent.com/u/63367021",
+      "name": "Paula Glover",
+      "email": "Abby31@yahoo.com",
+      "password": "VsCqb_4IOLdhPQX",
+      "country": "Yemen",
+      "city": "North Lilyanboro",
+      "gender": "Transsexual",
+      "phone": "224-353-4907 x267",
+      "college": "Computer Science",
+      "gpa": 3.15,
+      "grades": {
+        "Data Structures": 85,
+        "Algorithms": 85,
+        "Databases": 66
+      },
+      "id": "39"
+    },
+    {
+      "avatar": "https://avatars.githubusercontent.com/u/69220801",
+      "name": "Mr. Kelvin King",
+      "email": "Porter99@gmail.com",
+      "password": "suRFC1Mq6vJWYlq",
+      "country": "South Georgia and the South Sandwich Islands",
+      "city": "Rueckerfort",
+      "gender": "Gender neutral",
+      "phone": "868-260-6435 x303",
+      "college": "Business",
+      "gpa": 3.17,
+      "grades": {
+        "Accounting": 90,
+        "Marketing": 85,
+        "Economics": 63
+      },
+      "id": "40"
+    },
+    {
+      "avatar": "https://avatars.githubusercontent.com/u/92402666",
+      "name": "Alberto Lesch V",
+      "email": "Enrique25@hotmail.com",
+      "password": "YguSgHU1NfPfxHY",
+      "country": "Marshall Islands",
+      "city": "Lake Hassie",
+      "gender": "Non-binary",
+      "phone": "526-318-2062",
+      "college": "Science",
+      "gpa": 2.79,
+      "grades": {
+        "Physics": 72,
+        "Chemistry": 64,
+        "Biology": 73
+      },
+      "id": "41"
+    },
+    {
+      "avatar": "https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/2.jpg",
+      "name": "Don Goodwin",
+      "email": "Evangeline.Jacobson40@gmail.com",
+      "password": "MP6Nrc1VPTYC9QM",
+      "country": "Montenegro",
+      "city": "Port Akeem",
+      "gender": "Transgender female",
+      "phone": "310.449.6982 x15181",
+      "college": "Medicine",
+      "gpa": 3.0,
+      "grades": {
+        "Anatomy": 88,
+        "Physiology": 70,
+        "Biochemistry": 67
+      },
+      "id": "42"
+    },
+    {
+      "avatar": "https://avatars.githubusercontent.com/u/54303549",
+      "name": "Mark Murphy PhD",
+      "email": "Kory.Rogahn36@yahoo.com",
+      "password": "cpw8ZX8nzNyfnHx",
+      "country": "Germany",
+      "city": "Macejkovicton",
+      "gender": "Female to male trans man",
+      "phone": "638-423-2917 x95111",
+      "college": "Engineering",
+      "gpa": 3.23,
+      "grades": {
+        "Mechanics": 81,
+        "Thermodynamics": 98,
+        "Circuit Analysis": 63
+      },
+      "id": "43"
+    },
+    {
+      "avatar": "https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/15.jpg",
+      "name": "Ms. Diana Lind",
+      "email": "Estefania_Luettgen11@gmail.com",
+      "password": "jpChF4_Msv2wSlA",
+      "country": "Mauritania",
+      "city": "Faybury",
+      "gender": "Female to male transgender man",
+      "phone": "211-646-2481 x91413",
+      "college": "Arts",
+      "gpa": 2.96,
+      "grades": {
+        "Art History": 66,
+        "Literature": 60,
+        "Design": 96
+      },
+      "id": "44"
+    },
+    {
+      "avatar": "https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/51.jpg",
+      "name": "Darrell Kunde",
+      "email": "Clare.Schultz12@hotmail.com",
+      "password": "3bFQjCi8lfRumML",
+      "country": "Argentina",
+      "city": "Lake Gissellefurt",
+      "gender": "Androgyne",
+      "phone": "550.313.0522 x75630",
+      "college": "Arts",
+      "gpa": 3.05,
+      "grades": {
+        "Art History": 69,
+        "Literature": 94,
+        "Design": 66
+      },
+      "id": "45"
+    },
+    {
+      "avatar": "https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/male/512/45.jpg",
+      "name": "Carroll Mills",
+      "email": "Fay19@gmail.com",
+      "password": "da7Lroj3NM3U9Uy",
+      "country": "French Guiana",
+      "city": "Tryciachester",
+      "gender": "Pangender",
+      "phone": "1-414-790-2868 x33908",
+      "college": "Business",
+      "gpa": 2.77,
+      "grades": {
+        "Accounting": 83,
+        "Marketing": 61,
+        "Economics": 64
+      },
+      "id": "46"
+    },
+    {
+      "avatar": "https://avatars.githubusercontent.com/u/83620940",
+      "name": "Nellie Balistreri",
+      "email": "Brennan_Harber48@hotmail.com",
+      "password": "CuTLO_Z4RhshrZn",
+      "country": "Lesotho",
+      "city": "Eugeniastad",
+      "gender": "Transsexual person",
+      "phone": "455.523.1568",
+      "college": "Medicine",
+      "gpa": 3.01,
+      "grades": {
+        "Anatomy": 73,
+        "Physiology": 84,
+        "Biochemistry": 69
+      },
+      "id": "47"
+    },
+    {
+      "avatar": "https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/17.jpg",
+      "name": "Sammy Erdman IV",
+      "email": "Brock16@yahoo.com",
+      "password": "vBe3cDFs8Epr_2b",
+      "country": "Democratic People's Republic of Korea",
+      "city": "South Martinatown",
+      "gender": "Transmasculine",
+      "phone": "385.328.0565 x6768",
+      "college": "Science",
+      "gpa": 3.41,
+      "grades": {
+        "Physics": 76,
+        "Chemistry": 82,
+        "Biology": 98
+      },
+      "id": "48"
+    },
+    {
+      "avatar": "https://avatars.githubusercontent.com/u/18860646",
+      "name": "Wilma Zieme II",
+      "email": "Johan.Kilback@yahoo.com",
+      "password": "vQ0EpN3LbXGI_05",
+      "country": "Fiji",
+      "city": "Calistacester",
+      "gender": "Trans man",
+      "phone": "(348) 958-7938 x774",
+      "college": "Business",
+      "gpa": 3.2,
+      "grades": {
+        "Accounting": 83,
+        "Marketing": 90,
+        "Economics": 67
+      },
+      "id": "49"
+    },
+    {
+      "avatar": "https://avatars.githubusercontent.com/u/62279439",
+      "name": "Herbert McDermott",
+      "email": "Zachariah11@gmail.com",
+      "password": "RLk4RM72IVHrVXH",
+      "country": "Cuba",
+      "city": "North Carletonmouth",
+      "gender": "Cisgender woman",
+      "phone": "481-611-9465 x495",
+      "college": "Computer Science",
+      "gpa": 3.29,
+      "grades": {
+        "Data Structures": 67,
+        "Algorithms": 91,
+        "Databases": 89
+      },
+      "id": "50"
+    }
+  ],
+  "professors": [
+    {
+      "avatar": "https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/male/512/12.jpg",
+      "name": "Dr. Ahmed Hassan",
+      "email": "ahmed.hassan@m1.edu",
+      "password": "prof1001",
+      "phone": "010-2037-5091",
+      "college": "Engineering",
+      "courses": [
+        "Mechanics",
+        "Thermodynamics"
+      ],
+      "office": "Building B, Room 204",
+      "officeHours": "Sun & Tue 10:00 - 12:00",
+      "id": "1"
+    },
+    {
+      "avatar": "https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/8.jpg",
+      "name": "Dr. Sara Mansour",
+      "email": "sara.mansour@m1.edu",
+      "password": "prof1002",
+      "phone": "010-2074-5182",
+      "college": "Engineering",
+      "courses": [
+        "Circuit Analysis"
+      ],
+      "office": "Building B, Room 210",
+      "officeHours": "Mon & Wed 11:00 - 13:00",
+      "id": "2"
+    },
+    {
+      "avatar": "https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/male/512/33.jpg",
+      "name": "Dr. Omar Khaled",
+      "email": "omar.khaled@m1.edu",
+      "password": "prof1003",
+      "phone": "010-2111-5273",
+      "college": "Science",
+      "courses": [
+        "Physics",
+        "Chemistry"
+      ],
+      "office": "Building C, Room 105",
+      "officeHours": "Sun & Thu 09:00 - 11:00",
+      "id": "3"
+    },
+    {
+      "avatar": "https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/19.jpg",
+      "name": "Dr. Laila Farouk",
+      "email": "laila.farouk@m1.edu",
+      "password": "prof1004",
+      "phone": "010-2148-5364",
+      "college": "Science",
+      "courses": [
+        "Biology"
+      ],
+      "office": "Building C, Room 112",
+      "officeHours": "Tue & Thu 12:00 - 14:00",
+      "id": "4"
+    },
+    {
+      "avatar": "https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/male/512/47.jpg",
+      "name": "Dr. Youssef Nabil",
+      "email": "youssef.nabil@m1.edu",
+      "password": "prof1005",
+      "phone": "010-2185-5455",
+      "college": "Computer Science",
+      "courses": [
+        "Data Structures",
+        "Algorithms"
+      ],
+      "office": "Building D, Room 301",
+      "officeHours": "Mon & Wed 10:00 - 12:00",
+      "id": "5"
+    },
+    {
+      "avatar": "https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/26.jpg",
+      "name": "Dr. Mona Adel",
+      "email": "mona.adel@m1.edu",
+      "password": "prof1006",
+      "phone": "010-2222-5546",
+      "college": "Computer Science",
+      "courses": [
+        "Databases"
+      ],
+      "office": "Building D, Room 305",
+      "officeHours": "Sun & Tue 13:00 - 15:00",
+      "id": "6"
+    },
+    {
+      "avatar": "https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/male/512/5.jpg",
+      "name": "Dr. Karim Salem",
+      "email": "karim.salem@m1.edu",
+      "password": "prof1007",
+      "phone": "010-2259-5637",
+      "college": "Business",
+      "courses": [
+        "Accounting",
+        "Marketing",
+        "Economics"
+      ],
+      "office": "Building A, Room 120",
+      "officeHours": "Mon & Thu 10:00 - 12:00",
+      "id": "7"
+    },
+    {
+      "avatar": "https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/31.jpg",
+      "name": "Dr. Nadia Ibrahim",
+      "email": "nadia.ibrahim@m1.edu",
+      "password": "prof1008",
+      "phone": "010-2296-5728",
+      "college": "Arts",
+      "courses": [
+        "Art History",
+        "Literature",
+        "Design"
+      ],
+      "office": "Building E, Room 220",
+      "officeHours": "Tue & Wed 09:00 - 11:00",
+      "id": "8"
+    },
+    {
+      "avatar": "https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/male/512/60.jpg",
+      "name": "Dr. Tarek Mostafa",
+      "email": "tarek.mostafa@m1.edu",
+      "password": "prof1009",
+      "phone": "010-2333-5819",
+      "college": "Medicine",
+      "courses": [
+        "Anatomy",
+        "Physiology"
+      ],
+      "office": "Medical Building, Room 401",
+      "officeHours": "Sun & Wed 12:00 - 14:00",
+      "id": "9"
+    },
+    {
+      "avatar": "https://cdn.jsdelivr.net/gh/faker-js/assets-person-portrait/female/512/44.jpg",
+      "name": "Dr. Hana Samir",
+      "email": "hana.samir@m1.edu",
+      "password": "prof1010",
+      "phone": "010-2370-5910",
+      "college": "Medicine",
+      "courses": [
+        "Biochemistry"
+      ],
+      "office": "Medical Building, Room 410",
+      "officeHours": "Mon & Thu 13:00 - 15:00",
+      "id": "10"
+    }
+  ]
+}

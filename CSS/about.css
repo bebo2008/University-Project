@@ -1,0 +1,77 @@
+    /*  About University */ 
+
+
+#about img {
+    width: 45%;
+    height: auto;
+    border-radius: 30px;
+    padding: 0;
+    object-fit: cover;
+}
+
+
+.about-text {
+     margin-top: 30px;
+    width: 50%;
+    min-width: 0;
+    
+}
+
+
+
+#about {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 40px;
+}
+
+  #about h2 {
+    font-size: clamp(28px, 2.5vw, 200px);
+    color: #4da8ff;
+    margin-bottom: 20px;
+}
+
+.about-text p {
+    font-size: clamp(15px, 1.2vw, 120px);
+    font-weight: 800;
+    line-height: 1.7;
+    color: #e2e8f0;
+    margin-bottom: 18px;
+}
+
+
+
+@media (max-width: 600px) {
+
+    #about {
+        flex-direction: column;
+        gap: 25px;
+        padding: 25px 20px;
+    }
+
+    #about img {
+        width: 100%;
+        height: auto;
+    }
+
+    .about-text {
+        width: 100%;
+        margin-top: 0;
+    }
+
+    #about h2 {
+        font-size: 28px;
+    }
+
+    .about-text p {
+        font-size: 15px;
+    }
+
+}
+
+
+
+

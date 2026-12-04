@@ -1,0 +1,40 @@
+ input {
+    width: 100%;
+    margin-bottom: 12px;
+    padding: 13px;
+    color: white;
+    font-size: 15px;
+    background: #0d2554;
+    border: 1px solid #2a58b0;
+    border-radius: 10px;
+  }
+  #error {
+     min-height: 18px;
+      margin: 0 0 8px;
+       font-size: 13px; 
+       color: #ff7b7b;
+       }
+
+  .loginBtn {
+    padding: 13px;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    background: #1d7bff;
+    border: none;
+    border-radius: 10px;
+  }
+  .loginBtn {
+     width: 100%;
+     }
+  .loginBtn:hover {
+     background: #3b8dff;
+     }
+  .back {
+     display: inline-block;
+      margin-top: 16px;
+       font-size: 13px;
+        color: #4aa3ff;
+         text-decoration: none;
+         }
